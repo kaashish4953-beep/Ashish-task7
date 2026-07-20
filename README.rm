@@ -1,0 +1,24 @@
+# Responsive Laundry Website
+
+## Project Description
+This project is a simple responsive Laundry Website created using HTML and CSS. The webpage adjusts its layout for desktop, tablet, and mobile devices using CSS Media Queries.
+
+## Features
+- Responsive Navigation Bar
+- Logo and Username in Navbar
+- Navigation links hidden on mobile view
+- Responsive Hero Section
+- Image and text resize on smaller screens
+- Built using Flexbox and Media Queries
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Responsive Design
+- Desktop: Normal layout
+- Tablet: Smaller text and image with column layout
+- Mobile: Only logo and username are visible in the navbar, navigation links are hidden, and the hero section is displayed vertically.
+
+## Author
+Ashish Kumar
